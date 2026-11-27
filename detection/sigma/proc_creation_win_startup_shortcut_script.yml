@@ -1,0 +1,32 @@
+{
+  "title": "Windowsupdate Process Launches PowerShell With Startup Shortcut Script Name",
+  "id": "a358ef13-fe81-422c-a005-18a88292744f",
+  "status": "experimental",
+  "description": "Flags a PowerShell child with the reported temporary shortcut script name pattern. Review the parent executable path and follow-on file creation.",
+  "references": [
+    "https://www.seqrite.com/blog/operation-quicsilver-china-nexus-actor-targets-myanmar-diplomats-via-vhd-delivered-go-backdoor/",
+    "https://www.malwareinfo.app/blog/posts/operation-quicsilver-vhd-backdoor-malwareinfo-lab-analysis/"
+  ],
+  "author": "Myanmar Cyber Threat Intelligence Initiative",
+  "date": "2026-11-27",
+  "logsource": {
+    "category": "process_creation",
+    "product": "windows"
+  },
+  "detection": {
+    "selection": {
+      "ParentImage|endswith": "\\windowsupdate.exe",
+      "Image|endswith": "\\powershell.exe",
+      "CommandLine|contains": "\\create_lnk_"
+    },
+    "condition": "selection"
+  },
+  "falsepositives": [
+    "Legitimate packaging or automation that reuses the executable and script names"
+  ],
+  "level": "medium",
+  "tags": [
+    "attack.execution",
+    "attack.t1059.001"
+  ]
+}

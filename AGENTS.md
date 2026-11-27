@@ -1,3 +1,3 @@
 # Project instructions
 
-Stay within Phase 01 and follow RESEARCH_POLICY.md. Use the standard library, run the documented verification command and preserve evidence identifiers. Treat reviewed evidence and mappings in config as analyst inputs. Preserve source provenance and the commit-pinned ATT&CK release. Require explicit approval for external publication or submission.
+Follow RESEARCH_POLICY.md and stay within the authorized Phase 02 review checkpoint. Preserve the Phase 01 artifacts and baseline commit. Use the Python standard library, preserve evidence identifiers, and run the documented Phase 02 verification. Keep vendor observations, independent lab observations and analyst inference traceable to their sources. External contact or publication requires explicit approval.

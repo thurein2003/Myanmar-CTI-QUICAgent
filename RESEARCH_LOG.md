@@ -82,3 +82,8 @@
 - 2026-11-27T17:04:46+07:00 | 12 Automated testing | COMPLETED
 - 2026-11-27T17:04:46+07:00 | 13 Security and repository audit | COMPLETED
 - 2026-11-27T17:04:46+07:00 | 14 Final research summary | COMPLETED
+- 2026-11-27T17:22:28+07:00 | Phase 02 baseline confirmed at e7bb570, with private main matching. All 30 baseline tests passed.
+- 2026-11-27T17:22:28+07:00 | Phase 02 rediscovered stable Enterprise 20.1 from MITRE and verified the refreshed SHA-256 against the preserved snapshot.
+- 2026-11-27T17:22:28+07:00 | Phase 02 reclassified MalwareINFO observations claim by claim, including direct lab persistence and conditioned process and resolver telemetry.
+- 2026-11-27T17:22:28+07:00 | Phase 02 retained an unresolved family assessment and prepared the unsent MITRE inquiry for human review.
+- 2026-11-27T17:23:48+07:00 | Phase 02 online QA passed all 47 tests. Confirmed seven draft-eligible software mappings and two synthetic-only Windows rules.

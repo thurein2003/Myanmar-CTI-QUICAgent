@@ -702,5 +702,54 @@
       "started": "2026-11-27T17:04:46+07:00",
       "finished": "2026-11-27T17:04:46+07:00"
     }
+  },
+  "phase02": {
+    "baseline_commit": "e7bb570b154e8139adad28367dbf4f64f06ba50f",
+    "completed_at": "2026-11-27T17:23:59+07:00",
+    "release_checksum": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+    "stages": {
+      "baseline": {
+        "status": "COMPLETED",
+        "finished": "2026-11-27T17:23:52+07:00"
+      },
+      "inputs": {
+        "status": "COMPLETED",
+        "finished": "2026-11-27T17:23:53+07:00"
+      },
+      "review_and_package": {
+        "status": "COMPLETED",
+        "finished": "2026-11-27T17:23:56+07:00"
+      },
+      "qa": {
+        "status": "COMPLETED",
+        "started_at": "2026-11-27T17:23:49+07:00",
+        "finished": "2026-11-27T17:23:59+07:00"
+      }
+    },
+    "artifacts": {
+      "analysis/independent_source_review.md": "27a7411e85a1c183362b43b1ef9a4865a4283ad251099ff58a7b3ab45395fbb8",
+      "evidence/source_independence_matrix.csv": "b294d24efc3be8905fe3d6805674bc4822ee3275f58b88a65ab1cee89623fe91",
+      "evidence/phase02_evidence_registry.json": "9db760f9d9cc6abf31c971676b384bd550df3abaf5adb76db313bc31288ba7e4",
+      "reports/corroboration_assessment.md": "4c0d02c438e14c8cac1d735a6df2d950e7370f080b4ebe221f37bebf18c79ccd",
+      "intelligence/quicagent_grieflure_comparison.md": "a36b30a28ede80c62ee9c9f323c1de7a768d6b67a889dbc23afcd41f7f215613",
+      "evidence/family_identity_matrix.csv": "87eb2db9ed97614155b0cd371aa36a17b5c8dffce614ca6a82eb95917214c4c2",
+      "reports/family_identity_assessment.md": "efc55535a4a103612ebe4692339261d3cfac64b48e5d26b4402da2233039966d",
+      "mitre/phase02_mapping_review.csv": "f7227c7b9142964945fc494cdce8fdaede004fd20e62a56a05acdae7c59c4305",
+      "mitre/phase02_mapping_review.md": "342fac79e208d23f429801cf4ad1086c831cecb22ea4432706109586679ec7a5",
+      "mitre/validated_technique_mapping.json": "31342f9a96e36c19ee31df7cd2898e6b3340f78f64900f1c59ffce6ff892eee7",
+      "mitre/validated_navigator_layer.json": "96e8f0fae1e246f5fca4f7e7c925ba6d764c436581e9ded60a228eb626324427",
+      "mitre/phase02_coverage_audit.json": "7587672878888a68e5b4e78f650663050e1f299e412813e727deaceb342fb35f",
+      "mitre/phase02_coverage_audit.md": "8e80f2a6176fc1ccf33a37f0ce0d6b4260f751797606e36695ff5c5e2b45ae92",
+      "mitre/coverage_changes.md": "c1d200cbab8c1ea51c01c629cf39a9962f533f19a5cf627f50057a48ca9d494f",
+      "detection/phase02_detection_research.md": "77808659887907a73c9fbbffaf49614e947ec99f5034a6b2b5cf6f0f610eb1ff",
+      "detection/sigma/file_event_win_startup_systemin.yml": "8d8b842586324eb8250db31edf2924a1aba8f1017f3ab0c6b9b5bb3e35ce1170",
+      "detection/sigma/proc_creation_win_startup_shortcut_script.yml": "c7e1cdd1d05d83eecd4d34de274d73fb1af708c61593b8e2d85a0a14ce49788c",
+      "submission/mitre_preliminary_inquiry.md": "10f4113dd3c6566bab624623dcc9958ce0288db6c36be1c20ada4abaaf24c638",
+      "submission/phase02_contribution_draft.md": "565c05e7a36b40514b4b9577df4f8dc44a2b5d7588d6225ebc5c3f028d37788f",
+      "submission/proposed_software_entry.json": "57600f9fb78bfe7edc54a0c8520fa8cf4100676f7748578e5e67ded077ceacb4",
+      "submission/contribution_evidence_matrix.csv": "85141acafd0b7e7c41fa150b62c828a47a35b85a9657678c0a8d23f0eaf04b24",
+      "submission/human_review_checklist.md": "badf8066052f0227cb2eb0e069952c31f7eec7b82a8eedc989811b760cbd683b",
+      "submission/submission_readiness.md": "86505447e0bcd3a5b2a90a961cb7384fb262b57be2136ec85cad359c48a30cb6"
+    }
   }
 }

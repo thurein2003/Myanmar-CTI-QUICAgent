@@ -1,0 +1,187 @@
+[
+  {
+    "id": "M04",
+    "outcome": "REVISED",
+    "scope": "vendor_dynamic_with_conditioned_lookup",
+    "confidence": "high",
+    "evidence_ids": [
+      "E06",
+      "E20",
+      "E22"
+    ],
+    "definition": "A legitimate external service publishes information pointing to a different C2 location.",
+    "review": "Seqrite supplies the successful resolver response. The second lab supplies failed lookups only. T1102.002 would require the service to carry the bidirectional task channel.",
+    "procedure": "QUICAgent retrieved its command server address from a public web service before connecting to the backend.",
+    "software_eligible": true,
+    "human_review_status": "PENDING",
+    "subject": "QUICAgent",
+    "technique_id": "T1102.001",
+    "technique_name": "Dead Drop Resolver",
+    "tactic": "command-and-control",
+    "all_tactics": [
+      "command-and-control"
+    ],
+    "official_reference": "https://attack.mitre.org/techniques/T1102/001/",
+    "alternative_id": "T1102.002",
+    "alternative_name": "Bidirectional Communication",
+    "existing_procedures_with_same_sources": []
+  },
+  {
+    "id": "M05",
+    "outcome": "ACCEPTED_FOR_DRAFT",
+    "scope": "vendor_dynamic_observation",
+    "confidence": "high",
+    "evidence_ids": [
+      "E07",
+      "E20",
+      "E21"
+    ],
+    "definition": "Uses application-layer web protocols for command and control.",
+    "review": "HTTP/3 is the application protocol reported by Seqrite. T1095 describes non-application-layer communications. The disconnected lab did not independently reproduce the session.",
+    "procedure": "QUICAgent used HTTP/3 over QUIC to communicate with its command-and-control server in Seqrite’s analysis.",
+    "software_eligible": true,
+    "human_review_status": "PENDING",
+    "subject": "QUICAgent",
+    "technique_id": "T1071.001",
+    "technique_name": "Web Protocols",
+    "tactic": "command-and-control",
+    "all_tactics": [
+      "command-and-control"
+    ],
+    "official_reference": "https://attack.mitre.org/techniques/T1071/001/",
+    "alternative_id": "T1095",
+    "alternative_name": "Non-Application Layer Protocol",
+    "existing_procedures_with_same_sources": []
+  },
+  {
+    "id": "M06",
+    "outcome": "ACCEPTED_FOR_DRAFT",
+    "scope": "vendor_technical_analysis",
+    "confidence": "moderate",
+    "evidence_ids": [
+      "E08",
+      "E21",
+      "E26"
+    ],
+    "definition": "Uses known symmetric cryptography beyond inherent protocol protections.",
+    "review": "Seqrite describes symmetric payload protection independent of transport encryption. T1573.002 addresses different cryptographic material. The supplemental source does not report encrypted traffic.",
+    "procedure": "Seqrite reports that QUICAgent applies RC4 to command-and-control payloads.",
+    "software_eligible": true,
+    "human_review_status": "PENDING",
+    "subject": "QUICAgent",
+    "technique_id": "T1573.001",
+    "technique_name": "Symmetric Cryptography",
+    "tactic": "command-and-control",
+    "all_tactics": [
+      "command-and-control"
+    ],
+    "official_reference": "https://attack.mitre.org/techniques/T1573/001/",
+    "alternative_id": "T1573.002",
+    "alternative_name": "Asymmetric Cryptography",
+    "existing_procedures_with_same_sources": []
+  },
+  {
+    "id": "M07",
+    "outcome": "ACCEPTED_FOR_DRAFT",
+    "scope": "vendor_technical_analysis",
+    "confidence": "moderate",
+    "evidence_ids": [
+      "E09",
+      "E21"
+    ],
+    "definition": "Collects endpoint or operating-system details for discovery.",
+    "review": "The endpoint hostname is host identification. T1016 would require gathering network configuration information. The statement is limited to the hostname.",
+    "procedure": "QUICAgent collected the endpoint hostname for its initial beacon, as described by Seqrite.",
+    "software_eligible": true,
+    "human_review_status": "PENDING",
+    "subject": "QUICAgent",
+    "technique_id": "T1082",
+    "technique_name": "System Information Discovery",
+    "tactic": "discovery",
+    "all_tactics": [
+      "discovery"
+    ],
+    "official_reference": "https://attack.mitre.org/techniques/T1082/",
+    "alternative_id": "T1016",
+    "alternative_name": "System Network Configuration Discovery",
+    "existing_procedures_with_same_sources": []
+  },
+  {
+    "id": "M08",
+    "outcome": "ACCEPTED_FOR_DRAFT",
+    "scope": "vendor_technical_analysis",
+    "confidence": "moderate",
+    "evidence_ids": [
+      "E09"
+    ],
+    "definition": "Identifies the current or primary user of a system.",
+    "review": "A single current username maps to T1033. T1087.001 requires local account enumeration.",
+    "procedure": "QUICAgent collected the current username for its initial beacon, as described by Seqrite.",
+    "software_eligible": true,
+    "human_review_status": "PENDING",
+    "subject": "QUICAgent",
+    "technique_id": "T1033",
+    "technique_name": "System Owner/User Discovery",
+    "tactic": "discovery",
+    "all_tactics": [
+      "discovery"
+    ],
+    "official_reference": "https://attack.mitre.org/techniques/T1033/",
+    "alternative_id": "T1087.001",
+    "alternative_name": "Local Account",
+    "existing_procedures_with_same_sources": []
+  },
+  {
+    "id": "M09",
+    "outcome": "ACCEPTED_FOR_DRAFT",
+    "scope": "direct_lab_observation",
+    "confidence": "high",
+    "evidence_ids": [
+      "E10",
+      "E18"
+    ],
+    "definition": "Adds an item to a Startup folder or Registry run key for logon execution.",
+    "review": "The Startup location supplies the trigger. T1547.009 also covers creation of shortcuts, but this candidate retains the location-specific mapping and avoids double counting. No privilege escalation evidence.",
+    "procedure": "QUICAgent created a shortcut to the implant in the current user’s Startup folder.",
+    "software_eligible": true,
+    "human_review_status": "PENDING",
+    "subject": "QUICAgent",
+    "technique_id": "T1547.001",
+    "technique_name": "Registry Run Keys / Startup Folder",
+    "tactic": "persistence",
+    "all_tactics": [
+      "persistence",
+      "privilege-escalation"
+    ],
+    "official_reference": "https://attack.mitre.org/techniques/T1547/001/",
+    "alternative_id": "T1547.009",
+    "alternative_name": "Shortcut Modification",
+    "existing_procedures_with_same_sources": []
+  },
+  {
+    "id": "M10",
+    "outcome": "REVISED",
+    "scope": "vendor_analysis_and_conditioned_runtime",
+    "confidence": "moderate",
+    "evidence_ids": [
+      "E10",
+      "E19"
+    ],
+    "definition": "Executes PowerShell commands or scripts.",
+    "review": "Seqrite describes PowerShell use for persistence. The independent supporting launch was debugger-conditioned. T1059.003 describes the Windows command shell.",
+    "procedure": "Seqrite describes QUICAgent invoking PowerShell to create its Startup shortcut. A separate, analyst-modified trace recorded the PowerShell launch.",
+    "software_eligible": true,
+    "human_review_status": "PENDING",
+    "subject": "QUICAgent",
+    "technique_id": "T1059.001",
+    "technique_name": "PowerShell",
+    "tactic": "execution",
+    "all_tactics": [
+      "execution"
+    ],
+    "official_reference": "https://attack.mitre.org/techniques/T1059/001/",
+    "alternative_id": "T1059.003",
+    "alternative_name": "Windows Command Shell",
+    "existing_procedures_with_same_sources": []
+  }
+]

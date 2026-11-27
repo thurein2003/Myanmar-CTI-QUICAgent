@@ -1,19 +1,22 @@
 # Myanmar CTI | QUICAgent
 
-MM-CTI-001 audits public documentation of Operation QUICSILVER and its QUICAgent backdoor against a pinned MITRE ATT&CK® Enterprise snapshot. See [the latest phase status](reports/phase01_completion.md) and [the technical report](reports/technical_report.md).
+MM-CTI-001 audits public documentation of Operation QUICSILVER and QUICAgent against MITRE ATT&CK® Enterprise. [Phase 02 completion](reports/phase02_completion.md) · [Initiative’s contribution draft](submission/phase02_contribution_draft.md) · [Preserved Phase 01 report](reports/technical_report.md).
 
-## Run on Windows
+## Reproduce Phase 02 on Windows
 
-Use Python 3.11+ and PowerShell. The launcher creates a local standard-library virtual environment if needed.
+Use Python 3.11+ and the existing workspace virtual environment. Run these commands from the repository root on the Phase 02 branch or its descendant.
 
 ~~~powershell
-.\scripts\run_research.ps1
-.\scripts\resume_research.ps1 -Offline
-.\scripts\verify_project.ps1
+python -m venv .venv
+.\.venv\Scripts\python.exe -m tools.phase02 --refresh
 ~~~
 
-The first command refreshes approved document metadata and discovers the newest stable release from MITRE’s commit-pinned index. The second resumes from the first invalid checkpoint and uses the local dataset and source registry. The third reruns verification and reporting offline. A fresh clone needs the initial online run because the raw bundle is deliberately excluded from Git. For exact historical reproduction, retrieve the immutable URL recorded in data/processed/attack_release.json to the release path in data/attack and verify its SHA-256 before running offline. The historical source metadata and analyst inputs are tracked.
+Skip virtual environment creation if it already exists. The refresh retrieves approved public report pages and compares their normalized article fingerprints to the reviewed pins. It checks MITRE’s current release history against the official STIX index, downloads the commit-pinned Enterprise bundle and records the checksum. It then validates the evidence and mappings, regenerates the review artifacts and runs both phases’ tests.
 
-Review any normalized article-text fingerprint changes against the cited sections before updating config/reviewed_source_fingerprints.json. Reports and mappings from a previous successful run may coexist with a blocked refresh. Read state/progress.json for the stage status of the most recent run. Run reports and logs use Asia/Bangkok (UTC+07:00).
+For a historical rebuild, omit the refresh flag. Restore the bytes from the commit-pinned download URL in [the Phase 02 release metadata](data/processed/phase02_attack_release.json) to the ignored local file data/attack/phase02/enterprise-<version>-<sha256>.json if the archived bundle is missing. The runner checks the SHA-256 before use. The Phase 01 cache is also accepted when its bytes match the Phase 02 checksum. Add the optional --verify-remote flag with authenticated GitHub CLI to confirm the expected private origin. No dependencies beyond the standard library are needed.
 
-No dependency packages are required. GitHub access is independent of the research launcher. Private commits and pushes are human-authorized operations outside the pipeline.
+If the release adds a candidate or the reviewed article text changes, reassess the claims or coverage before updating the audit inputs. The runner keeps the original Phase 01 evidence and reports. For the Phase 01 launcher and report reproduction, use a separate checkout of baseline commit e7bb570.
+
+## Research status
+
+The current package is ready for human review. Two experimental Windows Sigma rules passed synthetic tests. Read the corroboration and family identity assessments before evaluating the unsent inquiry. [Detection notes](detection/phase02_detection_research.md) · [Readiness assessment](submission/submission_readiness.md).

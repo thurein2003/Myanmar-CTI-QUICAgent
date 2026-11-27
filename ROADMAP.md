@@ -1,4 +1,5 @@
 # Research roadmap
 
-- Phase 01 establishes the public-source baseline, validates a pinned ATT&CK release and assesses contribution readiness.
-- Phase 02 requires separate initiation. Seek another source of evidence, clarify GriefLure family boundaries and have a human review the highest-confidence implant procedures and current ATT&CK coverage before considering submission.
+- Phase 01 completed the baseline collection, evidence registry, mapping and original Enterprise coverage audit.
+- Phase 02 completed the independent lab review, GriefLure comparison, refreshed public audit, software mapping review and synthetic detection validation. The package is ready for human review.
+- Pending human review. Check the three strongest procedures, family boundaries and the proposed inquiry. Recheck current public coverage before deciding on any external contact.

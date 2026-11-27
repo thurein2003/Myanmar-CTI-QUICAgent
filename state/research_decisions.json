@@ -14,5 +14,25 @@
   {
     "decision": "Treat evidence source fingerprints as review boundaries",
     "reason": "A changed public document requires another source review before mappings can be eligible."
+  },
+  {
+    "phase": "02",
+    "decision": "Treat MalwareINFO as independent for same-corpus static and defined runtime claims",
+    "reason": "The report describes direct measurements alongside dependent and analyst-conditioned material."
+  },
+  {
+    "phase": "02",
+    "decision": "Keep shared malware-family identity unresolved",
+    "reason": "Builder and delivery overlap lacks a publicly reproducible implant crosswalk."
+  },
+  {
+    "phase": "02",
+    "decision": "Use two focused Windows event rules and a network hunt",
+    "reason": "No standalone QUIC signal provides adequate specificity in the reviewed telemetry."
+  },
+  {
+    "phase": "02",
+    "decision": "Mark the contribution package ready for human review",
+    "reason": "Public software and behavior evidence support a bounded review with explicit family and attribution limitations."
   }
 ]

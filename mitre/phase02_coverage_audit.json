@@ -1,0 +1,43 @@
+{
+  "version": "20.1",
+  "objects_searched": 26699,
+  "methods": [
+    "Case-insensitive name and alias equality; Unicode, punctuation and whitespace normalization",
+    "Compact normalized names and aliases; token-bounded mentions in descriptive fields",
+    "External reference URL and source-title comparison; external reference descriptions and IDs",
+    "Procedure descriptions, relationship endpoints and all object lifecycle states",
+    "Conservative name/alias similarity with length and prefix guards"
+  ],
+  "terms": [
+    "QUICAgent",
+    "QUIC Agent",
+    "QUIC-Agent",
+    "QUICSILVER",
+    "QUIC SILVER",
+    "Operation QUICSILVER"
+  ],
+  "related_terms": [
+    "GriefLure",
+    "Trojan.Dedok",
+    "Operation GriefLure",
+    "sfsvc.exe",
+    "360.dll",
+    "PerfectPioneer",
+    "KUKURAT"
+  ],
+  "fuzzy_threshold": 0.84,
+  "candidates": [],
+  "identity_candidates": 0,
+  "coverage_status": "NO_PUBLIC_MATCH_FOUND",
+  "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+  "release_commit": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+  "reference_urls": [
+    "https://www.seqrite.com/blog/operation-quicsilver-china-nexus-actor-targets-myanmar-diplomats-via-vhd-delivered-go-backdoor/",
+    "https://www.seqrite.com/blog/operation-grieflure-dissecting-an-apt-campaign-targeting-vietnams-military-telecom-philippine-healthcare/",
+    "https://thehackernews.com/2026/08/operation-quicsilver-targets-myanmar.html",
+    "https://www.malwareinfo.app/blog/posts/operation-quicsilver-vhd-backdoor-malwareinfo-lab-analysis/",
+    "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/"
+  ],
+  "confirmed_existing_matches": 0,
+  "unresolved_references": 0
+}
