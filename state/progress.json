@@ -1,0 +1,197 @@
+{
+  "research_id": "MM-CTI-001",
+  "status": "COMPLETED",
+  "offline": false,
+  "stages": {
+    "1": {
+      "name": "Environment validation",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:30+07:00",
+      "finished": "2026-11-27T17:04:31+07:00"
+    },
+    "2": {
+      "name": "Project initialization",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:31+07:00",
+      "finished": "2026-11-27T17:04:31+07:00"
+    },
+    "3": {
+      "name": "Source collection",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:31+07:00",
+      "finished": "2026-11-27T17:04:40+07:00"
+    },
+    "4": {
+      "name": "Source verification",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:40+07:00",
+      "finished": "2026-11-27T17:04:40+07:00"
+    },
+    "5": {
+      "name": "ATT&CK retrieval",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:40+07:00",
+      "finished": "2026-11-27T17:04:41+07:00"
+    },
+    "6": {
+      "name": "Dataset validation",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:41+07:00",
+      "finished": "2026-11-27T17:04:42+07:00"
+    },
+    "7": {
+      "name": "Coverage and alias audit",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:42+07:00",
+      "finished": "2026-11-27T17:04:44+07:00"
+    },
+    "8": {
+      "name": "Evidence registry generation",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:44+07:00",
+      "finished": "2026-11-27T17:04:45+07:00"
+    },
+    "9": {
+      "name": "Mapping validation",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:45+07:00",
+      "finished": "2026-11-27T17:04:45+07:00"
+    },
+    "10": {
+      "name": "Gap analysis",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:45+07:00",
+      "finished": "2026-11-27T17:04:45+07:00"
+    },
+    "11": {
+      "name": "Research report generation",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:45+07:00",
+      "finished": "2026-11-27T17:04:45+07:00"
+    },
+    "12": {
+      "name": "Automated testing",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:45+07:00",
+      "finished": "2026-11-27T17:04:46+07:00"
+    },
+    "13": {
+      "name": "Security and repository audit",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:46+07:00",
+      "finished": "2026-11-27T17:04:46+07:00"
+    },
+    "14": {
+      "name": "Final research summary",
+      "status": "COMPLETED",
+      "started": "2026-11-27T17:04:46+07:00",
+      "finished": "2026-11-27T17:04:46+07:00"
+    }
+  },
+  "errors": [],
+  "human_actions": [
+    "Human review of family identity before external submission"
+  ],
+  "current_stage": null,
+  "completed_stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+  ],
+  "pending_stages": [],
+  "blocked_stages": [],
+  "deliverables": [
+    ".env.example",
+    ".gitignore",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "RESEARCH_LOG.md",
+    "RESEARCH_POLICY.md",
+    "ROADMAP.md",
+    "analysis/limitations.md",
+    "config/approved_sources.json",
+    "config/research_config.json",
+    "data/processed/attack_release.json",
+    "data/processed/dataset_validation.json",
+    "data/processed/gap_decision.json",
+    "data/processed/security_audit.json",
+    "data/processed/source_validation.json",
+    "data/processed/test_results.json",
+    "detection/README.md",
+    "evidence/evidence_manifest.json",
+    "evidence/evidence_matrix.csv",
+    "evidence/evidence_registry.json",
+    "intelligence/attribution_review.md",
+    "intelligence/campaign_profile.md",
+    "intelligence/malware_profile.md",
+    "intelligence/related_entities.md",
+    "intelligence/timeline.md",
+    "mitre/alias_candidates.json",
+    "mitre/coverage_audit.json",
+    "mitre/coverage_audit.md",
+    "mitre/gap_analysis.md",
+    "mitre/navigator_layer.json",
+    "mitre/technique_mapping.csv",
+    "mitre/technique_mapping.json",
+    "pyproject.toml",
+    "reports/environment_audit.json",
+    "reports/environment_audit.md",
+    "reports/executive_summary.md",
+    "reports/phase01_completion.md",
+    "reports/technical_report.md",
+    "reports/validation_report.md",
+    "requirements.txt",
+    "scripts/resume_research.ps1",
+    "scripts/run_research.ps1",
+    "scripts/verify_project.ps1",
+    "sources/metadata/S01.json",
+    "sources/metadata/S02.json",
+    "sources/metadata/S03.json",
+    "sources/metadata/S04.json",
+    "sources/metadata/S05.json",
+    "sources/metadata/S06.json",
+    "sources/metadata/S07.json",
+    "sources/metadata/S08.json",
+    "sources/metadata/S09.json",
+    "sources/metadata/S10.json",
+    "sources/metadata/S11.json",
+    "sources/metadata/S12.json",
+    "sources/metadata/S13.json",
+    "sources/metadata/S14.json",
+    "sources/source_registry.json",
+    "sources/source_review.md",
+    "state/checkpoints.json",
+    "state/errors.json",
+    "state/progress.json",
+    "state/research_decisions.json",
+    "submission/contribution_draft.md",
+    "submission/submission_checklist.md"
+  ],
+  "dataset_version": "20.1",
+  "tests": {
+    "executed": 30,
+    "passed": 30,
+    "failed": 0,
+    "skipped": 0
+  },
+  "evidence_verification": {
+    "verified": 16,
+    "total": 16
+  },
+  "security_audit": "PASS",
+  "final_research_decision": "CONDITIONAL GO",
+  "next_action": "Review family identity and procedure evidence in Phase 02."
+}

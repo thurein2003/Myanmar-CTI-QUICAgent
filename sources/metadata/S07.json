@@ -1,0 +1,21 @@
+{
+  "id": "S07",
+  "url": "https://attack.mitre.org/groups/",
+  "title": "Groups",
+  "publisher": "MITRE ATT&CK",
+  "author": null,
+  "published": null,
+  "category": "official_reference",
+  "primary": false,
+  "independence": "Authoritative for the public ATT&CK catalog",
+  "findings": "Official catalog reference",
+  "limitations": "Rolling page; current transport and content recorded separately",
+  "reliability": "Official for its own catalog or contextual reporting only",
+  "retrieved_at": "2026-11-27T17:04:36+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "d8ca224c55c4f50bb35da553dc6cf1abd96c77dd8f4476dc8a3491ba8970cbc8",
+  "observed_title": "Groups | MITRE ATT&CK®",
+  "article_sha256": null,
+  "last_modified": "Thu, 05 Nov 2026 17:44:53 GMT",
+  "observed_publication": null
+}

@@ -1,0 +1,27 @@
+{
+  "version": "20.1",
+  "objects_searched": 26699,
+  "methods": [
+    "Case-insensitive name and alias equality; Unicode, punctuation and whitespace normalization",
+    "Compact normalized names and aliases; token-bounded mentions in descriptive fields",
+    "External reference URL and source-title comparison; external reference descriptions and IDs",
+    "Procedure descriptions, relationship endpoints and all object lifecycle states",
+    "Conservative name/alias similarity with length and prefix guards"
+  ],
+  "terms": [
+    "QUICAgent",
+    "QUIC Agent",
+    "QUIC-Agent",
+    "QUICSILVER",
+    "QUIC SILVER",
+    "Operation QUICSILVER"
+  ],
+  "related_terms": [
+    "GriefLure",
+    "Trojan.Dedok"
+  ],
+  "fuzzy_threshold": 0.84,
+  "candidates": [],
+  "identity_candidates": 0,
+  "coverage_status": "NO_PUBLIC_MATCH_FOUND"
+}

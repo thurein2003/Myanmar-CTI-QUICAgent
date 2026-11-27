@@ -1,0 +1,21 @@
+{
+  "id": "S13",
+  "url": "https://attack.mitre.org/resources/changelog.html",
+  "title": "Changelog",
+  "publisher": "MITRE ATT&CK",
+  "author": null,
+  "published": null,
+  "category": "official_reference",
+  "primary": false,
+  "independence": "Authoritative for the public ATT&CK catalog",
+  "findings": "Official catalog reference",
+  "limitations": "Rolling page; current transport and content recorded separately",
+  "reliability": "Official for its own catalog or contextual reporting only",
+  "retrieved_at": "2026-11-27T17:04:39+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "98e8ce9a2d32498ed1cb3dc7e49ac755df277c53da8a24c8508786ed2b670e73",
+  "observed_title": "Changelog | MITRE ATT&CK®",
+  "article_sha256": null,
+  "last_modified": "Thu, 05 Nov 2026 17:42:58 GMT",
+  "observed_publication": null
+}

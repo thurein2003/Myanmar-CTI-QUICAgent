@@ -1,0 +1,31 @@
+{
+  "dataset_candidates": [],
+  "confirmed_aliases": [],
+  "reviewed_identity_leads": [
+    {
+      "lead": "GriefLure",
+      "classification": "RELATED_ENTITY",
+      "evidence_ids": [
+        "E12",
+        "E13"
+      ],
+      "review": "Shared delivery and build evidence supports a relationship. The publisher describes variant and infrastructure differences. Family identity is unresolved."
+    },
+    {
+      "lead": "Trojan.Dedok",
+      "classification": "INSUFFICIENT_EVIDENCE",
+      "evidence_ids": [
+        "E16"
+      ],
+      "review": "Protection label without an explicit family crosswalk."
+    },
+    {
+      "lead": "FRP",
+      "classification": "RELATED_ENTITY",
+      "evidence_ids": [
+        "E07"
+      ],
+      "review": "T1095 cites FRP as QUIC-capable in ATT&CK. Transport overlap gives context only."
+    }
+  ]
+}

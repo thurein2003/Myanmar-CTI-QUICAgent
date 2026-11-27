@@ -1,0 +1,21 @@
+{
+  "id": "S02",
+  "url": "https://www.seqrite.com/blog/operation-grieflure-dissecting-an-apt-campaign-targeting-vietnams-military-telecom-philippine-healthcare/",
+  "title": "Operation GriefLure: Dissecting an APT Campaign Targeting Vietnam’s Military Telecom & Philippine Healthcare",
+  "publisher": "Seqrite",
+  "author": "Dixit Panchal",
+  "published": "2026-05-07",
+  "category": "primary_research",
+  "primary": true,
+  "independence": "Different campaign, same publisher; no independent confirmation of QUICSILVER",
+  "findings": "Related delivery tradecraft and context for potential family overlap",
+  "limitations": "Insufficient to establish family identity",
+  "reliability": "Original vendor analysis with source-visible observations",
+  "retrieved_at": "2026-11-27T17:04:32+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "a7ea9d904a70bbf1557f6967ceaa9970bffc6aec505cb19324ad23f059170ae3",
+  "observed_title": "Operation GriefLure APT Campaign Analysis | Seqrite",
+  "article_sha256": "672c91adebcbca46fe7c104a23872d542e03df878cc6c3119b241c126ae05816",
+  "last_modified": "2026-08-06T09:21:00+00:00",
+  "observed_publication": "2026-05-07T11:11:12+00:00"
+}

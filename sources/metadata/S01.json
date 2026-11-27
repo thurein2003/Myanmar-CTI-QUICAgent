@@ -1,0 +1,21 @@
+{
+  "id": "S01",
+  "url": "https://www.seqrite.com/blog/operation-quicsilver-china-nexus-actor-targets-myanmar-diplomats-via-vhd-delivered-go-backdoor/",
+  "title": "Operation QUICSILVER: China-Nexus Actor Targets Myanmar Diplomats via VHD-Delivered Go Backdoor",
+  "publisher": "Seqrite",
+  "author": "Priya Patel",
+  "published": "2026-08-17",
+  "category": "primary_research",
+  "primary": true,
+  "independence": "Original study; one research team",
+  "findings": "Myanmar targeting, related delivery artifacts, implant and vendor attribution",
+  "limitations": "No independently verified victim telemetry in this project",
+  "reliability": "Original vendor analysis with source-visible observations",
+  "retrieved_at": "2026-11-27T17:04:31+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "e7535a44fcecc3dfc8870125919ba9052e69f93f07c678653d358db94dd7267e",
+  "observed_title": "Operation QUICSILVER: China-Nexus Actor Targets Myanmar Diplomats via VHD-Delivered Go Backdoor | Seqrite",
+  "article_sha256": "e3f18bff54a3ad449484a5d590306d0c7eb0e7474b549536c386fa8c4df23900",
+  "last_modified": "2026-09-29T06:52:12+00:00",
+  "observed_publication": "2026-08-17T11:51:30+00:00"
+}

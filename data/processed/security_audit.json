@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "workspace_files_screened": 91,
+  "checks": [
+    "text and filename allowlist",
+    "credential patterns",
+    "required deliverables",
+    "official dataset checksum",
+    "source URL allowlist",
+    "zero external dependencies"
+  ],
+  "scope": "Local research artifacts. Remote identity and visibility are checked before any push."
+}

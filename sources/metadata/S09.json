@@ -1,0 +1,22 @@
+{
+  "id": "S09",
+  "url": "https://attack.mitre.org/resources/engage-with-attack/contribute/",
+  "title": "Contribute",
+  "publisher": "MITRE ATT&CK",
+  "author": null,
+  "published": null,
+  "category": "official_reference",
+  "primary": false,
+  "independence": "Authoritative for the public ATT&CK catalog",
+  "findings": "Official catalog reference",
+  "limitations": "Rolling page; current transport and content recorded separately",
+  "reliability": "Official for its own catalog or contextual reporting only",
+  "previous_url": "https://attack.mitre.org/resources/contribute/",
+  "retrieved_at": "2026-11-27T17:04:37+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "458009f1e28c20e62a7b24386d96dfdde0bb5e260e9ef023576bde5afe2d38eb",
+  "observed_title": "Contribute | MITRE ATT&CK®",
+  "article_sha256": null,
+  "last_modified": "Thu, 05 Nov 2026 17:44:53 GMT",
+  "observed_publication": null
+}

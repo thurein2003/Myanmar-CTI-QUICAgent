@@ -1,0 +1,21 @@
+{
+  "id": "S03",
+  "url": "https://thehackernews.com/2026/08/operation-quicsilver-targets-myanmar.html",
+  "title": "Operation QUICSILVER Targets Myanmar Government and IT with QUICAgent Backdoor",
+  "publisher": "The Hacker News",
+  "author": "Ravie Lakshmanan",
+  "published": "2026-08-24",
+  "category": "secondary",
+  "primary": false,
+  "independence": "Derived from S01",
+  "findings": "Restates targeting and timeline",
+  "limitations": "No original telemetry",
+  "reliability": "Official for its own catalog or contextual reporting only",
+  "retrieved_at": "2026-11-27T17:04:33+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "c9f5fcdfc0a852e878a9c76bc102a0031521b5eb29c073377f52c68ec683ca5f",
+  "observed_title": "Operation QUICSILVER Targets Myanmar Government and IT with QUICAgent Backdoor",
+  "article_sha256": "8de194ef46ad29d042d6de497cb6edde8f77c7789b64d3d7499e11be90c54f22",
+  "last_modified": "Fri, 27 Nov 2026 09:29:30 GMT",
+  "observed_publication": null
+}

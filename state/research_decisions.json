@@ -1,0 +1,18 @@
+[
+  {
+    "decision": "Use the active Git checkout",
+    "reason": "Environment path already contains the private repository origin. The attachment path did not exist."
+  },
+  {
+    "decision": "Use the MIT license for original project code and documentation",
+    "reason": "A LICENSE was requested without a license selection. Source attribution and third-party terms remain applicable."
+  },
+  {
+    "decision": "Use a conditional contribution threshold",
+    "reason": "A source-visible procedure and a clean public audit justify a candidate. Independent corroboration or a human review of family boundaries is a project readiness condition."
+  },
+  {
+    "decision": "Treat evidence source fingerprints as review boundaries",
+    "reason": "A changed public document requires another source review before mappings can be eligible."
+  }
+]

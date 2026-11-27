@@ -1,0 +1,21 @@
+{
+  "id": "S05",
+  "url": "https://attack.mitre.org/",
+  "title": "MITRE ATT&CK",
+  "publisher": "MITRE ATT&CK",
+  "author": null,
+  "published": null,
+  "category": "official_reference",
+  "primary": false,
+  "independence": "Authoritative for the public ATT&CK catalog",
+  "findings": "Official catalog reference",
+  "limitations": "Rolling page; current transport and content recorded separately",
+  "reliability": "Official for its own catalog or contextual reporting only",
+  "retrieved_at": "2026-11-27T17:04:35+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "52a0352afa8f34bd2520590e498d36c2ffec43c2b783ff3fae4bc700076c2561",
+  "observed_title": "MITRE ATT&CK®",
+  "article_sha256": null,
+  "last_modified": "Thu, 05 Nov 2026 17:42:58 GMT",
+  "observed_publication": null
+}

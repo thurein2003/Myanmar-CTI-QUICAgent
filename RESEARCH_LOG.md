@@ -1,0 +1,84 @@
+# Research log
+
+- 2026-11-27T17:00:43+07:00 | 01 Environment validation | COMPLETED
+- 2026-11-27T17:00:43+07:00 | 02 Project initialization | COMPLETED
+- 2026-11-27T17:00:43+07:00 | 03 Source collection | COMPLETED
+- 2026-11-27T17:00:43+07:00 | 04 Source verification | COMPLETED
+- 2026-11-27T17:00:44+07:00 | 05 ATT&CK retrieval | COMPLETED
+- 2026-11-27T17:00:44+07:00 | 06 Dataset validation | COMPLETED
+- 2026-11-27T17:00:47+07:00 | 07 Coverage and alias audit | COMPLETED
+- 2026-11-27T17:00:47+07:00 | 08 Evidence registry generation | COMPLETED
+- 2026-11-27T17:00:48+07:00 | 09 Mapping validation | COMPLETED
+- 2026-11-27T17:00:48+07:00 | 10 Gap analysis | COMPLETED
+- 2026-11-27T17:00:48+07:00 | 11 Research report generation | COMPLETED
+- 2026-11-27T17:00:50+07:00 | 12 Automated testing | COMPLETED
+- 2026-11-27T17:00:50+07:00 | 13 Security and repository audit | COMPLETED
+- 2026-11-27T17:00:50+07:00 | 14 Final research summary | COMPLETED
+- 2026-11-27T17:01:02+07:00 | 01 Environment validation | COMPLETED
+- 2026-11-27T17:01:03+07:00 | 02 Project initialization | COMPLETED
+- 2026-11-27T17:01:13+07:00 | 03 Source collection | COMPLETED
+- 2026-11-27T17:01:13+07:00 | 04 Source verification | COMPLETED
+- 2026-11-27T17:01:14+07:00 | 05 ATT&CK retrieval | COMPLETED
+- 2026-11-27T17:01:15+07:00 | 06 Dataset validation | COMPLETED
+- 2026-11-27T17:01:18+07:00 | 07 Coverage and alias audit | COMPLETED
+- 2026-11-27T17:01:18+07:00 | 08 Evidence registry generation | COMPLETED
+- 2026-11-27T17:01:18+07:00 | 09 Mapping validation | BLOCKED
+- 2026-11-27T17:02:16+07:00 | 01 Environment validation | COMPLETED
+- 2026-11-27T17:02:16+07:00 | 02 Project initialization | COMPLETED
+- 2026-11-27T17:02:27+07:00 | 03 Source collection | COMPLETED
+- 2026-11-27T17:02:27+07:00 | 04 Source verification | COMPLETED
+- 2026-11-27T17:02:28+07:00 | 05 ATT&CK retrieval | COMPLETED
+- 2026-11-27T17:02:29+07:00 | 06 Dataset validation | COMPLETED
+- 2026-11-27T17:02:32+07:00 | 07 Coverage and alias audit | COMPLETED
+- 2026-11-27T17:02:32+07:00 | 08 Evidence registry generation | COMPLETED
+- 2026-11-27T17:02:33+07:00 | 09 Mapping validation | COMPLETED
+- 2026-11-27T17:02:33+07:00 | 10 Gap analysis | COMPLETED
+- 2026-11-27T17:02:33+07:00 | 11 Research report generation | COMPLETED
+- 2026-11-27T17:02:34+07:00 | 12 Automated testing | COMPLETED
+- 2026-11-27T17:02:35+07:00 | 13 Security and repository audit | COMPLETED
+- 2026-11-27T17:02:35+07:00 | 14 Final research summary | COMPLETED
+- 2026-11-27T17:03:25+07:00 | 01 Environment validation | COMPLETED
+- 2026-11-27T17:03:25+07:00 | 02 Project initialization | COMPLETED
+- 2026-11-27T17:03:25+07:00 | 03 Source collection | COMPLETED
+- 2026-11-27T17:03:25+07:00 | 04 Source verification | COMPLETED
+- 2026-11-27T17:03:25+07:00 | 05 ATT&CK retrieval | COMPLETED
+- 2026-11-27T17:03:25+07:00 | 06 Dataset validation | COMPLETED
+- 2026-11-27T17:03:28+07:00 | 07 Coverage and alias audit | COMPLETED
+- 2026-11-27T17:03:28+07:00 | 08 Evidence registry generation | COMPLETED
+- 2026-11-27T17:03:28+07:00 | 09 Mapping validation | COMPLETED
+- 2026-11-27T17:03:28+07:00 | 10 Gap analysis | COMPLETED
+- 2026-11-27T17:03:28+07:00 | 11 Research report generation | COMPLETED
+- 2026-11-27T17:03:29+07:00 | 12 Automated testing | COMPLETED
+- 2026-11-27T17:03:30+07:00 | 13 Security and repository audit | COMPLETED
+- 2026-11-27T17:03:30+07:00 | 14 Final research summary | COMPLETED
+- 2026-11-27T17:03:37+07:00 | 13 Security and repository audit | COMPLETED
+- 2026-11-27T17:03:37+07:00 | 14 Final research summary | COMPLETED
+- 2026-11-27T17:03:38+07:00 | 01 Environment validation | COMPLETED
+- 2026-11-27T17:03:38+07:00 | 02 Project initialization | COMPLETED
+- 2026-11-27T17:03:49+07:00 | 03 Source collection | COMPLETED
+- 2026-11-27T17:03:49+07:00 | 04 Source verification | COMPLETED
+- 2026-11-27T17:03:49+07:00 | 05 ATT&CK retrieval | COMPLETED
+- 2026-11-27T17:03:50+07:00 | 06 Dataset validation | COMPLETED
+- 2026-11-27T17:03:53+07:00 | 07 Coverage and alias audit | COMPLETED
+- 2026-11-27T17:03:53+07:00 | 08 Evidence registry generation | COMPLETED
+- 2026-11-27T17:03:53+07:00 | 09 Mapping validation | COMPLETED
+- 2026-11-27T17:03:53+07:00 | 10 Gap analysis | COMPLETED
+- 2026-11-27T17:03:53+07:00 | 11 Research report generation | COMPLETED
+- 2026-11-27T17:03:54+07:00 | 12 Automated testing | COMPLETED
+- 2026-11-27T17:03:54+07:00 | 13 Security and repository audit | COMPLETED
+- 2026-11-27T17:03:54+07:00 | 14 Final research summary | COMPLETED
+- 2026-11-27T17:04:18+07:00 | Git preflight verified the authenticated owner, the configured origin, and private visibility.
+- 2026-11-27T17:04:31+07:00 | 01 Environment validation | COMPLETED
+- 2026-11-27T17:04:31+07:00 | 02 Project initialization | COMPLETED
+- 2026-11-27T17:04:40+07:00 | 03 Source collection | COMPLETED
+- 2026-11-27T17:04:40+07:00 | 04 Source verification | COMPLETED
+- 2026-11-27T17:04:41+07:00 | 05 ATT&CK retrieval | COMPLETED
+- 2026-11-27T17:04:42+07:00 | 06 Dataset validation | COMPLETED
+- 2026-11-27T17:04:44+07:00 | 07 Coverage and alias audit | COMPLETED
+- 2026-11-27T17:04:45+07:00 | 08 Evidence registry generation | COMPLETED
+- 2026-11-27T17:04:45+07:00 | 09 Mapping validation | COMPLETED
+- 2026-11-27T17:04:45+07:00 | 10 Gap analysis | COMPLETED
+- 2026-11-27T17:04:45+07:00 | 11 Research report generation | COMPLETED
+- 2026-11-27T17:04:46+07:00 | 12 Automated testing | COMPLETED
+- 2026-11-27T17:04:46+07:00 | 13 Security and repository audit | COMPLETED
+- 2026-11-27T17:04:46+07:00 | 14 Final research summary | COMPLETED

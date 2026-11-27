@@ -1,0 +1,21 @@
+{
+  "id": "S04",
+  "url": "https://www.malwareinfo.app/blog/posts/operation-quicsilver-vhd-backdoor-malwareinfo-lab-analysis/",
+  "title": "Operation QUICSILVER: Reconstructing and Testing the VHD-Delivered Backdoor",
+  "publisher": "Malware INFO",
+  "author": "Malware INFO Research Team",
+  "published": "2026-08-25",
+  "category": "secondary",
+  "primary": false,
+  "independence": "Self-classifies as secondary; laboratory work based on published material",
+  "findings": "Context about reproducibility",
+  "limitations": "No independent campaign or victim confirmation",
+  "reliability": "Official for its own catalog or contextual reporting only",
+  "retrieved_at": "2026-11-27T17:04:34+07:00",
+  "retrieval_status": "VERIFIED",
+  "sha256": "4b9fb6fd89d133291c10445e6c034e4f3a25c72d276c667efb6b590bdbedaa49",
+  "observed_title": "Operation QUICSILVER: Reconstructing and Testing the VHD-Delivered Backdoor — MalwareINFO Blog",
+  "article_sha256": "6b8d8772baf037ba3ed1c632f22b5fec141d739a601de210b4e50ae75073c42f",
+  "last_modified": "Wed, 04 Nov 2026 18:56:31 GMT",
+  "observed_publication": null
+}
