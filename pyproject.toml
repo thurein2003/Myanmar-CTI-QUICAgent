@@ -1,6 +1,0 @@
-[project]
-name = "myanmar-cti-quicagent"
-version = "0.1.0"
-description = "Passive public-source ATT&CK coverage audit"
-requires-python = ">=3.11"
-dependencies = []
